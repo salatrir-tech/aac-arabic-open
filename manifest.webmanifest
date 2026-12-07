@@ -1,0 +1,18 @@
+{
+  "name": "لوحة التواصل — تجريبي",
+  "short_name": "تواصل تجريبي",
+  "description": "لوحة تواصل بديل ومعزز بالعربية (نموذج أولي)",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#0b5fff",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
